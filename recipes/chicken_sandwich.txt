@@ -1,0 +1,15 @@
+Chicken Sandwich
+Calories: 350
+Bread slices: 2
+Cooked chicken breast: 100g
+Lettuce: 1/2 cup
+Tomato slices: 3
+Mayonnaise: 1 tbsp
+Salt: to taste
+Pepper: to taste
+Instructions:
+Toast the bread slices if desired.
+Spread mayonnaise on one slice of bread.
+Layer cooked chicken breast, lettuce, and tomato slices on top.
+Season with salt and pepper.
+Cover with the second slice of bread.
